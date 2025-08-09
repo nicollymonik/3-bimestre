@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    color: white;
+}
+
+/* Fundo com degradê animado rosa */
+.gradient-bg {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(-45deg, #ff4da6, #ff1a8c, #ff66b2, #ff99cc);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+    z-index: -3;
+}
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Lasers girando */
+.lasers {
+    position: absolute;
+    top: 0; left: 0;
+    width: 200%;
+    height: 200%;
+    background: repeating-conic-gradient(
+        from 0deg,
+        rgba(255, 255, 255, 0.15) 0deg 15deg,
+        transparent 15deg 30deg
+    );
+    animation: spin 10s linear infinite;
+    z-index: -2;
+}
+@keyframes spin {
+    0% { transform: rotate(0deg) translate(-25%, -25%); }
+    100% { transform: rotate(360deg) translate(-25%, -25%); }
+}
+
+/* Partículas subindo */
+.particles {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(circle, rgba(255,255,255,0.5) 2px, transparent 2px);
+    background-size: 50px 50px;
+    animation: moveParticles 5s linear infinite;
+    z-index: -1;
+}
+@keyframes moveParticles {
+    0% { background-position: 0 0; }
+    100% { background-position: 0 -50px; }
+}
+
+.container {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+    pad
